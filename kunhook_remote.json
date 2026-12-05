@@ -1,13 +1,4 @@
 {
   "enabled": false,
-  "features": {
-    "vip": true,
-    "ad": true,
-    "splash": true,
-    "reward": true,
-    "download": true,
-    "personalize": true,
-    "bottombar": true
-  },
-  "msg": "2026-12-05 正常放行"
+  "msg": "2026-12-05 紧急全关"
 }
