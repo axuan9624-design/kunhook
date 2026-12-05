@@ -1,5 +1,5 @@
 {
-  "enabled": true,
+  "enabled": false,
   "features": {
     "vip": true,
     "ad": true,
